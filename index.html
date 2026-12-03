@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بغداد - طالب أمن سيبراني</title>
+  <style>
+    :root {
+      --bg-dark: #070b14;
+      --surface: rgba(15, 23, 42, 0.82);
+      --card: rgba(30, 41, 59, 0.55);
+      --accent-blue: #38bdf8;
+      --accent-teal: #2dd4bf;
+      --accent-purple: #818cf8;
+      --text-main: #f1f5f9;
+      --text-sub: #94a3b8;
+      --line: rgba(148, 163, 184, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--bg-dark);
+      background-image:
+        radial-gradient(circle at 18% 20%, rgba(56, 189, 248, 0.2), transparent 40%),
+        radial-gradient(circle at 82% 78%, rgba(45, 212, 191, 0.16), transparent 42%),
+        radial-gradient(circle at 50% 50%, rgba(129, 140, 248, 0.08), transparent 60%);
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .profile-card {
+      width: 100%;
+      max-width: 660px;
+      background: var(--surface);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 24px;
+      padding: 36px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .specialty-tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--accent-teal);
+      background: rgba(45, 212, 191, 0.12);
+      border: 1px solid rgba(45, 212, 191, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .name-heading {
+      font-size: 2.3rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #ffffff, var(--accent-blue), var(--accent-teal));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    .bio-text {
+      color: var(--text-sub);
+      font-size: 1rem;
+      line-height: 1.75;
+      margin-bottom: 28px;
+    }
+
+    .info-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .info-tile {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .info-tile:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent-blue);
+    }
+
+    .tile-title {
+      font-size: 0.84rem;
+      color: var(--text-sub);
+      margin-bottom: 6px;
+    }
+
+    .tile-detail {
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .topics-box {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 28px;
+    }
+
+    .topics-heading {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--accent-blue);
+      margin-bottom: 12px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .chip {
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid var(--line);
+      color: var(--text-main);
+      font-size: 0.86rem;
+      padding: 7px 14px;
+      border-radius: 12px;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-note {
+      color: var(--text-sub);
+      font-size: 0.86rem;
+    }
+
+    .contact-link {
+      text-decoration: none;
+      background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 10px 20px;
+      border-radius: 12px;
+      transition: transform 0.2s ease;
+    }
+
+    .contact-link:hover {
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <main class="profile-card">
+    <span class="specialty-tag">أمن سيبراني</span>
+    <h1 class="name-heading">بغداد</h1>
+    <p class="bio-text">
+      صفحة تعريفية شخصية بتصميم هادئ ومتناسق، مخصصة لعرض الاسم والتخصص والاهتمامات التقنية بوضوح.
+    </p>
+
+    <section class="info-row">
+      <div class="info-tile">
+        <div class="tile-title">الاسم</div>
+        <div class="tile-detail">بغداد</div>
+      </div>
+
+      <div class="info-tile">
+        <div class="tile-title">التخصص</div>
+        <div class="tile-detail">طالب أمن سيبراني</div>
+      </div>
+    </section>
+
+    <section class="topics-box">
+      <div class="topics-heading">الاهتمامات</div>
+      <div class="chips">
+        <span class="chip">الأمن السيبراني</span>
+        <span class="chip">حماية الأنظمة</span>
+        <span class="chip">البرمجة</span>
+        <span class="chip">تصميم الواجهات</span>
+      </div>
+    </section>
+
+    <div class="card-footer">
+      <span class="footer-note">بغداد - طالب أمن سيبراني</span>
+      <a class="contact-link" href="https://t.me/KKIK_l" target="_blank">@KKIK_l</a>
+    </div>
+  </main>
+</body>
+</html>
